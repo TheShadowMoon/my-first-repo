@@ -1,0 +1,1 @@
+Ini adalah contoh teks isi file randomg
